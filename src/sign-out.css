@@ -1,0 +1,43 @@
+/* --- Signout Container --- */
+/* Renamed from ".con" for better clarity */
+.signout-container {
+  text-align: center;
+  margin: 50px auto; /* Centers the box with 50px top/bottom margin */
+  padding: 30px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f0f0f0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 400px; /* A more realistic maximum width */
+  /* background-image: url('photo.jpg'); */ /* Uncomment this if you have the image */
+  background-size: cover;
+  background-position: center;
+}
+
+/* --- Scoped Header Text --- */
+/* Now this only affects h2 tags inside the container */
+.signout-container h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* --- Scoped Signout Button --- */
+/* This style now only applies to buttons with the .signout-button class */
+.signout-button {
+  background-color: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 25px; /* Slightly larger for better clickability */
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.signout-button:hover {
+  background-color: #c0392b;
+}

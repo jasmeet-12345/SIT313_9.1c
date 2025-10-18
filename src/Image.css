@@ -1,0 +1,21 @@
+/* Apply basic resets and ensure the page takes up the full viewport */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden; /* Prevents scrollbars from appearing */
+  font-family: sans-serif; /* Good practice to set a base font */
+}
+
+/* Apply the background image directly to the body */
+body {
+  /* Shorthand 'background' property */
+  background: url('./1234.jpg') no-repeat center center;
+
+  /* Ensure the background covers the entire element */
+  background-size: cover;
+
+  /* Optional: Keeps the background fixed during scroll, if you ever add content */
+  background-attachment: fixed;
+}

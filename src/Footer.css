@@ -1,0 +1,80 @@
+/* General reset for default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- Footer Styles --- */
+
+/* Renamed from .green-footer for clarity, as the background is black */
+.site-footer {
+  background-color: #000000;
+  color: white;
+  padding: 30px 15px; /* Added some side padding for smaller screens */
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: space-around; /* space-around often works better than space-between */
+  flex-wrap: wrap;
+  gap: 20px; /* Adds space between flex items, a modern alternative to margin */
+}
+
+.footer-section {
+  flex: 1; /* Allows sections to grow */
+  min-width: 200px; /* Ensures sections don't get too squished */
+  margin-bottom: 20px;
+}
+
+.footer-section h4 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.footer-section ul {
+  list-style: none; /* Removes default bullet points */
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: white;
+  display: block;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: #c0392b; /* A shade of red for hover */
+}
+
+/* This section is for content that should span the full width at the bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 15px;
+  flex-basis: 100%; /* Ensures this section takes the full width */
+}
+
+/* Renamed from .horizontal-line as this class styles a navigation menu, not a line */
+.footer-bottom-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.footer-bottom-nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+.footer-bottom-nav a:hover {
+  color: #39003e; /* A shade of purple for hover */
+  text-decoration: underline;
+}
+
+/* Style for icons within links (e.g., Font Awesome icons) */
+.footer-section ul li a i {
+  margin-right: 8px; /* Added a bit more space */
+}

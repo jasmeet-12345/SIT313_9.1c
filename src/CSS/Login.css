@@ -1,0 +1,118 @@
+/* Login.css - Centered, Modern Compact Rectangle */
+
+/* 0. Global Styling & Centering */
+body, html {
+  height: 100%;
+  margin: 0;
+  display: flex; /* Enable Flexbox for centering */
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  background-color: #f0f2f5; /* Light, modern background color for contrast */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; /* Modern, system font stack */
+}
+
+/* 1. Container - Compact Rectangle */
+.container {
+  background-color: #ffffff; /* Pure white background */
+  padding: 30px 25px;
+  border-radius: 12px;      /* Slightly more rounded corners for a modern card look */
+  width: 340px;             /* Slightly wider for a better balance */
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  box-sizing: border-box;
+  /* Enhanced subtle box shadow for depth and polish */
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1); 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Optional: Subtle lift on hover */
+.container:hover {
+    transform: translateY(-2px); /* Slight lift */
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* 2. Headings */
+h1 {
+  margin: 0 0 25px 0;       /* Increased bottom margin for better separation */
+  font-size: 1.6rem;        /* Impactful heading size */
+  text-align: center;
+  color: #1c2e4a;           /* Deep navy for professional look */
+  font-weight: 700;         
+}
+
+/* 3. Inputs */
+input[type="text"],
+input[type="password"],
+input[type="tel"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #e1e4e8; /* Very subtle border */
+  border-radius: 8px;      /* Consistent, slightly more rounded fields */
+  box-sizing: border-box;
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Input focus style for better usability */
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="tel"]:focus {
+  border-color: #007bff;
+  outline: none;
+  /* Cleaner focus ring */
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15); 
+}
+
+/* 4. Buttons */
+.button, .button2 {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff; /* Primary blue */
+  color: #fff;
+  border: none;
+  border-radius: 8px;      /* Consistent rounding with inputs */
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  margin-top: 5px; 
+}
+
+.button2 {
+    /* Secondary button style (e.g., "Forgot Password" or "Back") */
+    background-color: #6c757d; 
+    margin-top: 10px; 
+}
+
+.button:hover {
+  background-color: #0056b3;
+  transform: translateY(-1px);
+}
+
+.button2:hover {
+    background-color: #5a6268;
+    transform: translateY(-1px);
+}
+
+.button:active, .button2:active {
+    transform: translateY(0);
+}
+
+
+/* 5. Signup Link / Secondary Action */
+.signup {
+  margin-top: 20px;        /* Increased separation */
+  text-align: center;
+  color: #007bff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.signup:hover {
+  text-decoration: underline;
+  color: #0056b3;
+}

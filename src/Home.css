@@ -1,0 +1,117 @@
+/* --- Global Theme Variables --- */
+:root {
+  --navbar-bg: #0b1a22;
+  --text-on-navbar: #e6f0f4;
+  --muted-on-navbar: rgba(230, 240, 244, 0.75);
+  --muted-2: rgba(230, 240, 244, 0.12);
+  --accent: #4fd1c5;
+  --radius: 8px;
+  --transition: 180ms ease;
+}
+
+/* --- Base Styles --- */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #111;
+  margin: 0;
+}
+
+/* --- Navbar Container --- */
+.navbar {
+  background-color: var(--navbar-bg);
+  color: var(--text-on-navbar);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 20px;
+  box-shadow: 0 2px 8px rgba(2, 6, 23, 0.35);
+  border-bottom: 1px solid var(--muted-2);
+  position: relative;
+}
+
+/* --- Logo Styling --- */
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  letter-spacing: 0.2px;
+}
+
+/* --- Search Area --- */
+.search-box {
+  flex: 1;
+  max-width: 640px;
+  margin: 0 20px;
+}
+
+.search-box input[type="text"] {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  border: 1px solid var(--muted-2);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-on-navbar);
+  font-size: 15px;
+  outline: none;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.02);
+  transition: box-shadow var(--transition), border-color var(--transition);
+}
+
+.search-box input[type="text"]::placeholder {
+  color: rgba(230, 240, 244, 0.6);
+}
+
+.search-box input[type="text"]:focus {
+  border-color: rgba(79, 209, 197, 0.95);
+  box-shadow: 0 4px 18px rgba(79, 209, 197, 0.08);
+}
+
+/* --- Navigation Links (Scoped) --- */
+/* A specific class for the nav list is better than a generic 'ul' */
+.navbar-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Combined the two 'a' tag rules into one for clarity */
+.navbar-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--text-on-navbar);
+  text-decoration: none;
+  border: 1px solid var(--muted-2);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all var(--transition); /* Simplified transition */
+}
+
+/* Primary "call to action" button style */
+.navbar-nav a.primary {
+  background: linear-gradient(90deg, rgba(79, 209, 197, 0.12), rgba(79, 209, 197, 0.06));
+  border-color: rgba(79, 209, 197, 0.22);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* --- Hover & Active States --- */
+.navbar-nav a:hover {
+  transform: translateY(-2px);
+  background-color: rgba(255, 255, 255, 0.04);
+  border-color: var(--muted-on-navbar); /* Added a subtle border color change */
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.28);
+}
+
+.navbar-nav a.primary:hover {
+  background: rgba(79, 209, 197, 0.14);
+  border-color: rgba(79, 209, 197, 0.4); /* Stronger border on primary hover */
+  box-shadow: 0 8px 22px rgba(79, 209, 197, 0.08);
+}
